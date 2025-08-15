@@ -1,0 +1,40 @@
+{% extends "blog/base.html" %}
+
+{% block content %}
+<div class="container">
+    <header>
+        <h1>About This Blog</h1>
+    </header>
+
+    <main>
+        <section id="mission">
+            <h2>Our Mission</h2>
+            <p>
+                Welcome to our blog! This is a space dedicated to sharing insights, tutorials, and stories about
+                technology, software development, and everything in between. Our goal is to create a community of
+                learners and builders.
+            </p>
+        </section>
+
+        <section id="author">
+            <h2>About the Author</h2>
+            <p>
+                My name is [Your Name], and I'm a [Your Profession] with a passion for [Your Interests]. I started this
+                blog to document my learning journey and share knowledge with the tech community.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>
+                Feel free to connect with me on <a href="#">LinkedIn</a> or check out my projects on <a
+                    href="#">GitHub</a>.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; {% now "Y" %} My Blog. All rights reserved.</p>
+    </footer>
+</div>
+{% endblock content %}
